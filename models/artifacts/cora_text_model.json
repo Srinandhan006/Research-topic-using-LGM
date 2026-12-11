@@ -1,0 +1,24 @@
+{
+  "content_sha256": "b8ebed0fd45e53995abafd1b70cf6a9fcc8f86abc5826d69b97fe6ca46e9c8ee",
+  "training_ids_sha256": "a9cf80705a443bff249b941a7a6c84825285706751ad63eb09224123355c1e36",
+  "seed": 42,
+  "train_count": 140,
+  "class_names": [
+    "Case_Based",
+    "Genetic_Algorithms",
+    "Neural_Networks",
+    "Probabilistic_Methods",
+    "Reinforcement_Learning",
+    "Rule_Learning",
+    "Theory"
+  ],
+  "algorithm": "multiclass_logistic_regression",
+  "optimizer": "Adam",
+  "epochs": 1200,
+  "learning_rate": 0.03,
+  "l2": 0.001,
+  "feature_count": 1433,
+  "class_count": 7,
+  "text_validation_accuracy": 0.572,
+  "text_test_accuracy": 0.523
+}

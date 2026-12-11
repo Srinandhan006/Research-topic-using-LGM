@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "*.content": "tsv",
+    "*.cites": "tsv",
+    "*.tsv": "tsv"
+  }
+}
